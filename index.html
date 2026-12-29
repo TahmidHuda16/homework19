@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Homework #19</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- LOGIN CARD -->
+      <div class="card login-card">
+        <h2 class="login-title">Welcome Back!</h2>
+        <p class="subtitle">Sign in to access your colorful dashboard.</p>
+
+        <form id="login-form">
+          <div class="form-group">
+            <label for="login-email">Email Address</label>
+            <input
+              type="email"
+              id="login-email"
+              placeholder="you@example.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <input
+              type="password"
+              id="login-password"
+              placeholder="••••••••"
+              required
+            />
+          </div>
+
+          <button type="submit" class="btn btn-login">Sign In</button>
+          <p id="login-message" class="status-msg"></p>
+          <a href="#" class="footer-link">Forgot your password?</a>
+        </form>
+      </div>
+
+      <!-- DELETE ACCOUNT CARD -->
+      <div class="card delete-card">
+        <h2 class="delete-title">Delete Account</h2>
+        <p class="subtitle">
+          We're sorry to see you go. Confirm your details below.
+        </p>
+
+        <div class="warning-box">
+          <strong>Warning:</strong> This action is permanent and cannot be
+          undone. All your data will be wiped immediately.
+        </div>
+
+        <form id="delete-form">
+          <div class="form-group">
+            <label for="delete-confirm">Type "DELETE" to confirm</label>
+            <input
+              type="text"
+              id="delete-confirm"
+              placeholder="DELETE"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="delete-password">Current Password</label>
+            <input
+              type="password"
+              id="delete-password"
+              placeholder="Enter your password"
+              required
+            />
+          </div>
+
+          <button type="submit" class="btn btn-delete">
+            Permanently Delete
+          </button>
+          <p id="delete-message" class="status-msg"></p>
+          <a href="#" id="cancel-delete" class="footer-link"
+            >Cancel and clear</a
+          >
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
